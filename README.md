@@ -1,12 +1,53 @@
-# React + Vite
+# Apple React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Apple-inspired frontend project built using **Vite**, **React**, and **Bootstrap**.
 
-Currently, two official plugins are available:
+## Table of Contents
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- [Demo](#demo)
+- [Features](#features)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Deployment](#deployment)
+- [Contributing](#contributing)
+- [License](#license)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Demo
+
+Live demo hosted on GitHub Pages:  
+[https://Elenitadese.github.io/Apple-React](https://Elenitadese.github.io/Apple-React)
+
+---
+
+## Features
+
+- Fully responsive design using **Bootstrap 5**
+- Modern React functional components
+- Multiple sections showcasing Apple products
+- Header with navigation, search, cart, and YouTube icon
+- Footer component
+- Smooth routing with **react-router-dom**
+- Easy deployment to GitHub Pages
+
+---
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Elenitadese/Apple-React.git
+cd Apple-React
+2.Install dependencies:
+
+npm install
+
+Usage
+
+Start the development server:
+
+npm run dev
+Open http://localhost:5173
+ in your browser to view the app.
